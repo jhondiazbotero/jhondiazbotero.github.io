@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.jhondiazbotero.dechiripa",
+      "sha256_cert_fingerprints": [
+        "EE:68:CD:2D:AC:13:59:65:D4:10:3C:BF:8E:12:09:96:B5:A4:A2:28:F1:3F:A9:2B:C6:B0:53:6F:49:A4:CB:9A"
+      ]
+    }
+  }
+]
